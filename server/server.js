@@ -19,7 +19,8 @@ const JugadorSchema = new mongoose.Schema({
   fecha: { type: Date, default: Date.now }
 });
 
-const Jugador = mongoose.model("Jugador", JugadorSchema);
+const Jugador = mongoose.model("Jugador", JugadorSchema, "jugadores");
+
 
 
 async function conectarMongo() {
